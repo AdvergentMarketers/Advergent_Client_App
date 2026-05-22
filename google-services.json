@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674239688268",
+    "project_id": "advergent-client-app",
+    "storage_bucket": "advergent-client-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674239688268:android:1a74b91dd4c06adab6cee9",
+        "android_client_info": {
+          "package_name": "com.advergent.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnD44thJl_pZ0xsmmWnB4P8OR8_vLlSfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
