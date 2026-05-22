@@ -2,9 +2,9 @@
   "expo": {
     "name": "Advergent",
     "slug": "advergent-mobile",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/icon-solid.png",
     "splash": {
       "image": "./assets/logo.png",
       "resizeMode": "contain",
@@ -23,7 +23,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logo.png",
+        "foregroundImage": "./assets/icon-solid.png",
         "backgroundColor": "#F7F7F8" 
       },
       "package": "com.advergent.mobile",
